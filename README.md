@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=madmaxgrey&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="madmaxgrey banner" width="100%" />
+<img src="assets/banner.svg" alt="madmaxgrey" width="100%" />
 
 # Hi 👋, I'm madmaxgrey
 
@@ -37,20 +37,33 @@
 
 ## ⭐ Star Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/madmaxgrey/AchievementManager">🏆 AchievementManager</a></h3>
-      Millennium plugin that adds an Achievement Manager tab to a game's achievements window in the Steam library.<br><br>
-      <img src="https://img.shields.io/github/stars/madmaxgrey/AchievementManager?style=for-the-badge&color=22d3ee&labelColor=0b0f1a" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/madmaxgrey/BrewHub">🍺 BrewHub</a></h3>
-      Short description of BrewHub goes here.<br><br>
-      <img src="https://img.shields.io/github/stars/madmaxgrey/BrewHub?style=for-the-badge&color=22d3ee&labelColor=0b0f1a" />
-    </td>
-  </tr>
-</table>
+### 🏆 [Achievement Manager](https://github.com/madmaxgrey/AchievementManager)
+
+A [Millennium](https://steambrew.app) plugin that adds an **Achievement Manager** button next to *View My Achievements* on a game's page in the Steam library. It opens a window styled like Steam's own Properties window, where you can unlock or lock the game's achievements on your Steam account.
+
+- Every achievement as a card with icon, name, description, unlock date and a toggle, plus filter, search and sort
+- Global unlock percentages and a **Stats** view for numeric stats
+- Five window designs to pick from, and an optional **Silent mode**
+- Changes are staged first, then written to your account after a confirmation
+- Works on Windows and Linux
+
+[Source](https://github.com/madmaxgrey/AchievementManager) · [Releases](https://github.com/madmaxgrey/AchievementManager/releases)
+&nbsp;<img src="https://img.shields.io/github/stars/madmaxgrey/AchievementManager?style=flat-square&color=22d3ee&labelColor=0b0f1a" />
+
+---
+
+### 🍺 [Brew Hub](https://github.com/madmaxgrey/BrewHub)
+
+A Millennium plugin that adds a **Brew Hub** tab to Millennium's settings, next to Plugins. It lists the themes and plugins from [steambrew.app](https://steambrew.app) and installs them with one click, using Millennium's own installer.
+
+- **Themes** and **Plugins** sections laid out like steambrew.app, with sort, filter and search
+- Click a card for details and the full README, or hit **Install** and watch progress on the card
+- Installed themes offer **Use theme**, installed plugins offer **Enable**, and uninstalling in Millennium updates the card without a restart
+- **Unofficial** section: add any plugin or theme by its GitHub link, with update checks
+- Translated into ten languages and works with any theme on Windows and Linux
+
+[Source](https://github.com/madmaxgrey/BrewHub) · [Releases](https://github.com/madmaxgrey/BrewHub/releases)
+&nbsp;<img src="https://img.shields.io/github/stars/madmaxgrey/BrewHub?style=flat-square&color=22d3ee&labelColor=0b0f1a" />
 
 ---
 
@@ -66,6 +79,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" alt="footer" />
+<img src="assets/footer.svg" alt="" width="100%" />
 
 </div>
