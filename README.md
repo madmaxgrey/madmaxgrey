@@ -4,8 +4,6 @@
 
 # Hi 👋, I'm madmaxgrey
 
-### A Developer, Tinkerer & Open Source Lover
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=520&lines=Building+Millennium+plugins+%26+themes;Steam+client+customization;Making+things+look+better" alt="Typing animation" />
 
 </div>
