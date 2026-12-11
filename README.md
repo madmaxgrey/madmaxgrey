@@ -4,16 +4,16 @@
 
 ### Hi 👋, I'm madmaxgrey
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=700&lines=Building+Millennium+plugins+%26+themes;Steam+client+customization;Making+things+look+better" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=B062FD&center=true&vCenter=true&width=700&lines=Building+Millennium+plugins+%26+themes;Steam+client+customization;Making+things+look+better" alt="Typing animation" />
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Steam-000000?style=flat-square&logo=steam&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-14101f?style=flat&logo=typescript&logoColor=b062fd" />
+  <img src="https://img.shields.io/badge/JavaScript-14101f?style=flat&logo=javascript&logoColor=b062fd" />
+  <img src="https://img.shields.io/badge/CSS3-14101f?style=flat&logo=css3&logoColor=b062fd" />
+  <img src="https://img.shields.io/badge/Python-14101f?style=flat&logo=python&logoColor=b062fd" />
+  <img src="https://img.shields.io/badge/C%23-14101f?style=flat&logo=csharp&logoColor=b062fd" />
+  <img src="https://img.shields.io/badge/C%2B%2B-14101f?style=flat&logo=cplusplus&logoColor=b062fd" />
+  <img src="https://img.shields.io/badge/Steam-14101f?style=flat&logo=steam&logoColor=b062fd" />
 </p>
 
 </div>
@@ -32,12 +32,16 @@
     <td width="50%" valign="top">
       <h3><a href="https://github.com/madmaxgrey/AchievementManager">🏆 AchievementManager</a></h3>
       Millennium plugin that adds an Achievement Manager button to a game's page in the Steam library, where you can unlock or lock achievements on your account.<br><br>
-      <img src="https://img.shields.io/github/stars/madmaxgrey/AchievementManager?style=for-the-badge&color=22d3ee&labelColor=0b0f1a" />
+      <img src="https://img.shields.io/github/v/release/madmaxgrey/AchievementManager?style=flat&color=b062fd&labelColor=14101f" />
+      <img src="https://img.shields.io/github/stars/madmaxgrey/AchievementManager?style=flat&color=b062fd&labelColor=14101f" />
+      <img src="https://img.shields.io/github/downloads/madmaxgrey/AchievementManager/total?style=flat&color=b062fd&labelColor=14101f" />
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/madmaxgrey/BrewHub">🍺 BrewHub</a></h3>
       Millennium plugin that adds a Brew Hub tab to Millennium's settings, listing themes and plugins from steambrew.app and installing them in one click.<br><br>
-      <img src="https://img.shields.io/github/stars/madmaxgrey/BrewHub?style=for-the-badge&color=22d3ee&labelColor=0b0f1a" />
+      <img src="https://img.shields.io/github/v/release/madmaxgrey/BrewHub?style=flat&color=b062fd&labelColor=14101f" />
+      <img src="https://img.shields.io/github/stars/madmaxgrey/BrewHub?style=flat&color=b062fd&labelColor=14101f" />
+      <img src="https://img.shields.io/github/downloads/madmaxgrey/BrewHub/total?style=flat&color=b062fd&labelColor=14101f" />
     </td>
   </tr>
 </table>
@@ -45,9 +49,9 @@
 ### 📊 GitHub
 
 <div align="center">
-  <img src="https://img.shields.io/github/followers/madmaxgrey?style=for-the-badge&logo=github&color=22d3ee&labelColor=0b0f1a" />
-  <img src="https://img.shields.io/github/stars/madmaxgrey/AchievementManager?style=for-the-badge&logo=github&label=AchievementManager&color=22d3ee&labelColor=0b0f1a" />
-  <img src="https://img.shields.io/github/stars/madmaxgrey/BrewHub?style=for-the-badge&logo=github&label=BrewHub&color=22d3ee&labelColor=0b0f1a" />
+  <img src="https://img.shields.io/github/followers/madmaxgrey?style=flat&logo=github&color=b062fd&labelColor=14101f" />
+  <img src="https://img.shields.io/github/stars/madmaxgrey/AchievementManager?style=flat&logo=github&label=AchievementManager&color=b062fd&labelColor=14101f" />
+  <img src="https://img.shields.io/github/stars/madmaxgrey/BrewHub?style=flat&logo=github&label=BrewHub&color=b062fd&labelColor=14101f" />
 </div>
 
 <div align="center">
